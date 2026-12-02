@@ -66,55 +66,9 @@ I like understanding what happens beneath the interface: how applications are st
 
 Quality over repository count. These are the projects that best represent how I build.
 
-### HangriTok &nbsp;·&nbsp; *Co-founder · Frontend & Dashboard Lead*
 
-**Discover places through food videos and restaurant search.**
 
-<a href="https://github.com/SmiriAziz/HangriTok">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=SmiriAziz&repo=HangriTok&bg_color=0B1020&title_color=C58D9F&text_color=DCC5CC&icon_color=C58D9F&border_color=45516A" alt="HangriTok repository card" />
-</a>
 
-A full-stack food discovery platform combining short-form videos, restaurant search, a web app, a mobile app, and restaurant-owner tools.
-
-**My part:** leading frontend work across web and mobile, building the restaurant-owner dashboard and onboarding flow, and working with the team on Elasticsearch indexing and search so product requirements connect cleanly to the backend.
-
-```mermaid
-flowchart LR
-    W["Web<br/>React · TS · Vite"] --> API
-    M["Mobile<br/>React Native · Expo"] --> API
-    O["Owner dashboard"] --> API
-    API["FastAPI<br/>Python 3.12"] --> DB[("MySQL")]
-    API --> ES[("Elasticsearch")]
-    API --> CDN["Media CDN"]
-    M --> MAP["Map tile server"]
-
-    classDef app fill:#142039,color:#F3EFE8,stroke:#C58D9F,stroke-width:2px
-    classDef svc fill:#0B1020,color:#DCC5CC,stroke:#C58D9F
-    class W,M,O app
-    class API,DB,ES,CDN,MAP svc
-```
-
-<details>
-<summary><b>Full architecture & infrastructure</b></summary>
-
-<br/>
-
-| Layer | Technologies |
-|---|---|
-| Backend API | Python 3.12 · FastAPI |
-| Web | React · TypeScript · Vite |
-| Mobile | React Native · Expo |
-| Database | MySQL |
-| Search | Elasticsearch |
-| Local environment | Docker Compose |
-| Infrastructure | Kubernetes configurations |
-| Supporting services | Media CDN · Map tile server |
-
-</details>
-
-`Status: working demo · in development` &nbsp;→&nbsp; [**Explore the repository**](https://github.com/SmiriAziz/HangriTok)
-
----
 
 ### Khzenty
 
