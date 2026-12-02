@@ -105,29 +105,8 @@ A self-hosted personal dashboard for habits, workouts, meals, sleep, and routine
 </td>
 <td width="50%" valign="top">
 
-#### Moon Portfolio Tracker
 
-Turns GitHub contribution activity into a personal progress dashboard, with streaks and an installable iPhone PWA.
 
-`GitHub OAuth` `API integration` `PWA`
-
-[Repository →](https://github.com/mounasmiri?tab=repositories)
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-#### CoreDB
-
-A C++ exploration of how databases work underneath: data storage, management, and the concepts behind them.
-
-`C++` `Systems programming` `Database fundamentals`
-
-[Repository →](https://github.com/mounasmiri?tab=repositories)
-
-</td>
-<td width="50%" valign="top">
 
 #### MonnWear
 
